@@ -1,0 +1,29 @@
+# Build output (regenerated from sources)
+build/
+
+# Downloaded papers (copyright; keep links in references.bib instead)
+sources/pdf/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Simulation outputs that can be regenerated
+simulation/results/tmp/
+
+# Secrets and local settings
+.env
+.claude/settings.local.json
+
+# IDE settings (personal)
+.idea/
+.vscode/
+
+# Office / OS junk
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,26 @@
+# Base Python environment for the course project (Python 3.12).
+# Install:  uv pip install -r requirements.txt --python "$env:USERPROFILE\.venvs\nuclear-materials\Scripts\python.exe"
+# Simulation-specific packages are added after the simulation topic is chosen.
+
+# numerics and data
+numpy
+scipy
+pandas
+
+# plots
+matplotlib
+
+# fitting, uncertainties, units
+lmfit
+uncertainties
+pint
+
+# nuclear data helpers
+periodictable
+radioactivedecay
+
+# slides
+python-pptx
+
+# notebooks
+jupyter
