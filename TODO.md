@@ -36,7 +36,8 @@
 - [ ] Установить шрифты GHEA Grapalat / GHEA Mariam (вручную; пока работает Sylfaen)
 - [ ] (по желанию) `paper-search-mcp`, Zotero MCP — если будете вести общую библиотеку Zotero
 - [ ] Структура папок, шаблон Typst (титульный лист ЕГУ, содержание, нумерация), дизайн-шаблон pptx
-- [ ] `git init` + `.gitignore` (build/, PDF статей) — окружение уже вне проекта
+- [x] Git-репозиторий + `.gitignore`; приватный GitHub: https://github.com/artakkaramyann/nuclear-tech-materials-science
+- [ ] Пригласить участников команды в репозиторий (Settings → Collaborators)
 - [ ] Остальным участникам команды: повторить установку (команды в docs/RESOURCES.md, раздел 2)
 
 ## 2. Часть 1 — Материаловедение (база)
